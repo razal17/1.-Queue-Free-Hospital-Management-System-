@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Queue-Free Hospital Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Queue-Free Hospital Management System</h1>
+
+    <div class="container">
+
+        <h2>Book Appointment</h2>
+
+        <form id="appointmentForm">
+
+            <input type="text" id="patientName"
+                placeholder="Patient Name" required>
+
+            <select id="doctor">
+                <option>Dr. Kumar</option>
+                <option>Dr. Priya</option>
+                <option>Dr. Ahmed</option>
+            </select>
+
+            <input type="date" id="date" required>
+
+            <button type="submit">Book Appointment</button>
+
+        </form>
+
+        <h2>Doctor Availability</h2>
+
+        <p id="availability">
+            Dr. Kumar - Available
+        </p>
+
+        <h2>Live Queue</h2>
+
+        <ul id="queueList"></ul>
+
+        <h2>Notifications</h2>
+
+        <p id="notification">No notifications</p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
